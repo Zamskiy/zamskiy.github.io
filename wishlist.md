@@ -67,6 +67,8 @@ layout: page
 
 # Материальные предметы
 
+* **хорошие болторезы** <br />
+<br />
 * **CRKD Nitro Deck**  <br />
 [https://crkd.gg/pages/nitro-deck](https://crkd.gg/pages/nitro-deck) <br />
 [https://ozon.by/product/crkd-nitro-deck-professionalnaya-portativnaya-deck-effekt-holla-dzhoystik-nulevoy-dreyf-steka-1383202699/](https://ozon.by/product/crkd-nitro-deck-professionalnaya-portativnaya-deck-effekt-holla-dzhoystik-nulevoy-dreyf-steka-1383202699/) <br />
@@ -83,11 +85,6 @@ layout: page
 [https://repebble.com/index](https://repebble.com/index) <br />
 * **Необъяснимо привлекательная сумка-органайзер**   <br />
 [https://muudstore.com/products/betina-knit](https://muudstore.com/products/betina-knit) <br />
-* **Феррожидкостная ритм-лампа**  <br />
-Больше всего мне нравятся те, что круглые и на ножках: <br />
-[https://lumiosastore.com/products/ferrofluid-music-visualizer-lamp-not-speaker](https://lumiosastore.com/products/ferrofluid-music-visualizer-lamp-not-speaker) <br />
-Они еще могут называться ferrofluid visualizer, ferrofluid lamp, Magnetic rhythm lamp и так далее, и паковаться в корпуса любой формы; их производит миллион китайских вендоров, наверняка есть похуже и получше, есть "temu-level" и поприличнее, поэтому даю ссылку не на конкретный объект, а на видео "как это выглядит": <br />
-[https://www.youtube.com/watch?v=iDJUvMZP5YM](https://www.youtube.com/watch?v=iDJUvMZP5YM) <br />
  <br />
  * **Колонка Divoom MiniToo**  <br />
 [https://divoom.com/products/minitoo](https://divoom.com/products/minitoo)  <br />
