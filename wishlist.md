@@ -25,13 +25,9 @@ layout: page
 * Бессмысленно дорогое факсимильное издание Лавкрафта <br />
 [www.spbooks.com/155-at-the-mountains-of-madness-9791095457152.html](www.spbooks.com/155-at-the-mountains-of-madness-9791095457152.html)<br />
  <br />
-* **«Броня и блеск. Искусство власти. Доспехи Ренессанса»** <br />
-[https://slovobooks.ru/catalog/bronya_i_blesk_iskusstvo_vlasti_dospekhi_renessansa/](https://slovobooks.ru/catalog/bronya_i_blesk_iskusstvo_vlasti_dospekhi_renessansa/)<br />
- <br />
  * **«Европейская охота и охотничье оружие от Средневековья до конца XVIII века»**  <br />
 [https://www.labirint.ru/books/486643/](https://www.labirint.ru/books/486643/)  <br />
-
- 
+<br />
 ***Что я хочу получить или на бумаге, или электронную версию DRM-free***: <br />
  <br />
 <p class="message">
@@ -48,8 +44,6 @@ layout: page
 Именно это издание, все остальные неполные (да, ВСЕ остальные!)
 </p>
 <br />
-* **Бодлер «Об искусстве» в издании «Искусства» 1986 года**  <br />
-[https://fantlab.ru/edition373511](https://fantlab.ru/edition373511)  <br />
 * **Антология «Поэты Первой мировой», оба тома**  <br />
 [Антология «Поэты Первой мировой»](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%8D%D1%82%D1%8B_%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B9_%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_(%D1%81%D0%B5%D1%80%D0%B8%D1%8F))  <br />
 * **«Легенда о Карагай. Роман в 40 некрологах»**  <br />
@@ -86,8 +80,6 @@ layout: page
 * **Необъяснимо привлекательная сумка-органайзер**   <br />
 [https://muudstore.com/products/betina-knit](https://muudstore.com/products/betina-knit) <br />
  <br />
- * **Колонка Divoom MiniToo**  <br />
-[https://divoom.com/products/minitoo](https://divoom.com/products/minitoo)  <br />
 * **Пластмассовая сабля от Black Fencer** <br />
 1864 Bowl Gymnasium Sword V2 <br />
 [https://blackfencer.com/en/63-like-steel-waster-saber-v2.html](https://blackfencer.com/en/63-like-steel-waster-saber-v2.html) <br />
@@ -106,16 +98,12 @@ layout: page
 * **Гадальные карты "Дом, в котором..."**  <br />
 [https://vk.ru/market/product/gadalnye-karty-quotdom-v-kotoromquot-7304400-6610977](https://vk.ru/market/product/gadalnye-karty-quotdom-v-kotoromquot-7304400-6610977)  <br />
 
-
-
 # Диски для Плейстейшен-4:
 <p class="message">
 Или просто дайте поиграть! :) Мне не принципиально владеть этими играми, я хочу их пройти!
 </p>
 * **Raidou Remastered: The Mystery of the Soulless Army** <br />
 https://en.wikipedia.org/wiki/Raidou_Remastered:_The_Mystery_of_the_Soulless_Army <br />
-* **Metaphor: ReFantazio** <br />
-https://en.wikipedia.org/wiki/Metaphor:_ReFantazio <br />
 
 # Дорогущие предметы, которые «сам себе не купишь»
 <p class="message">
